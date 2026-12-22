@@ -1,0 +1,23 @@
+{
+ "schema": "ae.jaula.receipt/0.1",
+ "engine": "openai/jillclimb",
+ "engine_revision": "0ebfe1cd020ea3e119eb54b6032e7ad606cece77",
+ "arch": "aarch64",
+ "test": "//tests/suites/jaula:jaula",
+ "result": "2/2 passed",
+ "fuel_limit": 1000000,
+ "fuel_spent": 1972,
+ "plan_length": 103,
+ "no_io": [
+  "fetch",
+  "XMLHttpRequest",
+  "process",
+  "require"
+ ],
+ "infinite_loop": "paused at fuel 50000 (3 polls pending)",
+ "snapshot_encoding": "Fixed",
+ "snapshot_bytes": 142959,
+ "snapshot_sha256": "e4f792c64111bc92598c692daec9ea51c997b2e7a75a6558e6e93008e33bfb1e",
+ "at": "2026-12-22T00:56-06:00",
+ "authority": "HUMAN://ROOT"
+}
